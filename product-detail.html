@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Detail — Pearls</title>
+    <meta
+      name="description"
+      content="Explore botanical ingredients, shades, and ritual guidance for Pearls beauty essentials."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement-bar">
+      Free shipping on all orders $50+ · Use code PEARLS25 for 25% off ritual sets
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <button
+          type="button"
+          class="hamburger-btn"
+          data-hamburger
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="shop.html" class="nav-link">Shop</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="index.html" class="brand-wordmark">PEARLS</a>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            data-search-toggle
+            aria-label="Search products"
+            aria-expanded="false"
+            aria-controls="header-search-bar"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="21" y2="21" />
+            </svg>
+          </button>
+
+          <a href="cart.html" class="cart-link" aria-label="Shopping bag">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M6 7h12l1 13H5L6 7z" />
+              <path d="M9 7a3 3 0 0 1 6 0" />
+            </svg>
+            <span class="cart-label-text">Bag</span>
+            <span class="cart-count" data-cart-count>0</span>
+          </a>
+        </div>
+      </div>
+
+      <div id="header-search-bar" class="header-search-bar" data-search-bar>
+        <div class="container">
+          <form class="header-search-form" data-header-search-form>
+            <label for="header-search-input" class="sr-only">Search Pearls products</label>
+            <input
+              id="header-search-input"
+              type="search"
+              class="header-search-input"
+              data-header-search-input
+              placeholder="Search lip oils, body mists, facial serums..."
+            />
+            <button type="submit" class="btn btn-primary btn-sm">Search</button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav-backdrop" data-mobile-backdrop></div>
+    <aside id="mobile-nav-drawer" class="mobile-nav-drawer" data-mobile-drawer aria-label="Mobile navigation">
+      <div class="mobile-nav-head">
+        <span class="brand-wordmark">PEARLS</span>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile links">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="shop.html" class="mobile-nav-link">Shop All</a>
+        <a href="about.html" class="mobile-nav-link">About Pearls</a>
+        <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+        <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+        <a href="checkout.html" class="mobile-nav-link">Checkout</a>
+      </nav>
+      <div class="mobile-nav-categories">
+        <span class="mobile-nav-kicker">Collections</span>
+        <a href="shop.html?category=lip-care" class="mobile-cat-link">Lip Gloss &amp; Lip Oils</a>
+        <a href="shop.html?category=body-mists" class="mobile-cat-link">Body Mists &amp; Fragrances</a>
+        <a href="shop.html?category=skincare" class="mobile-cat-link">Skin Care Products</a>
+      </div>
+    </aside>
+
+    <main id="pdp-root">
+      <section class="section">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb" style="margin-bottom:28px;">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="shop.html">Shop</a>
+            <span aria-hidden="true">/</span>
+            <a id="pdp-breadcrumb-cat" href="shop.html">Category</a>
+            <span aria-hidden="true">/</span>
+            <span id="pdp-breadcrumb-name">Product</span>
+          </nav>
+
+          <div class="pdp-layout">
+            <div class="pdp-gallery">
+              <div id="pdp-main-stage" class="pdp-main-stage"></div>
+              <div class="pdp-thumbs" role="group" aria-label="Product views">
+                <button type="button" class="pdp-thumb is-active" data-pdp-view="bottle">Bottle Studio</button>
+                <button type="button" class="pdp-thumb" data-pdp-view="texture">Texture Study</button>
+                <button type="button" class="pdp-thumb" data-pdp-view="notes">Botanical Origin</button>
+              </div>
+            </div>
+
+            <div class="pdp-info">
+              <div id="pdp-category" class="pdp-meta-line">Category</div>
+              <h1 id="pdp-title" class="pdp-title">Loading Product...</h1>
+
+              <div id="pdp-rating" class="product-rating" style="justify-content:flex-start; margin-bottom:0;"></div>
+
+              <div class="pdp-price-line">
+                <span id="pdp-price" class="tabular-nums">$0.00</span>
+                <span id="pdp-compare-price" class="product-compare-price tabular-nums" style="display:none;"></span>
+              </div>
+
+              <p id="pdp-short-desc" class="pdp-desc"></p>
+
+              <div>
+                <span id="pdp-variant-label" class="variant-group-label">Variant</span>
+                <div id="pdp-variants" class="variant-options"></div>
+              </div>
+
+              <div class="purchase-row">
+                <div class="qty-stepper" aria-label="Quantity selector">
+                  <button type="button" id="pdp-qty-dec" class="qty-btn" aria-label="Decrease quantity">-</button>
+                  <span id="pdp-qty-val" class="qty-val">1</span>
+                  <button type="button" id="pdp-qty-inc" class="qty-btn" aria-label="Increase quantity">+</button>
+                </div>
+
+                <button type="button" id="pdp-add-btn" class="btn btn-primary" style="flex:1;">
+                  Add to Bag
+                </button>
+              </div>
+
+              <div id="pdp-feedback" class="pdp-feedback" role="status" aria-live="polite">
+                <span>Added to your Pearls shopping bag.</span>
+                <a href="cart.html" style="text-decoration:underline; font-weight:600;">View Bag &amp; Checkout</a>
+              </div>
+
+              <div class="pdp-tabs">
+                <div class="pdp-tab-buttons" role="tablist">
+                  <button type="button" class="pdp-tab-btn is-active" data-pdp-tab="ritual">Daily Ritual</button>
+                  <button type="button" class="pdp-tab-btn" data-pdp-tab="ingredients">Key Ingredients</button>
+                  <button type="button" class="pdp-tab-btn" data-pdp-tab="shipping">Shipping &amp; Returns</button>
+                </div>
+                <div id="pdp-tab-panel" class="pdp-tab-panel"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="border-top:1px solid var(--border-subtle);">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Pair With Your Ritual</h2>
+            <p class="section-subtitle">Complementary Pearls essentials across lip, scent, and skin.</p>
+          </div>
+          <div id="pdp-related-grid" class="product-grid-3"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">PEARLS</div>
+            <p class="footer-about">
+              Clean botanical beauty formulated for luminous skin, cushioned lips, and tranquil everyday fragrance rituals.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-heading">Shop</h3>
+            <ul class="footer-links">
+              <li><a href="shop.html">All Products</a></li>
+              <li><a href="shop.html?category=lip-care">Lip Gloss &amp; Lip Oils</a></li>
+              <li><a href="shop.html?category=body-mists">Body Mists &amp; Fragrances</a></li>
+              <li><a href="shop.html?category=skincare">Skin Care Products</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Company</h3>
+            <ul class="footer-links">
+              <li><a href="about.html">About Pearls</a></li>
+              <li><a href="contact.html">Contact &amp; FAQ</a></li>
+              <li><a href="cart.html">Shopping Bag</a></li>
+              <li><a href="checkout.html">Checkout</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Newsletter</h3>
+            <p class="footer-about">Receive 10% off your first ritual and seasonal batch notes.</p>
+            <form class="newsletter-form" data-newsletter-form novalidate>
+              <label for="footer-email-pdp" class="sr-only">Email address</label>
+              <input id="footer-email-pdp" type="email" class="field-input" placeholder="you@example.com" required />
+              <button type="submit" class="btn btn-primary btn-sm">Join</button>
+            </form>
+            <p class="newsletter-msg" data-newsletter-msg aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Pearls Botanical Beauty. All rights reserved.</span>
+          <span>Cruelty-Free · Dermatologist Tested · Recyclable Glass</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

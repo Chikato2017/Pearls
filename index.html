@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pearls — Clean Botanical Beauty Storefront</title>
+    <meta
+      name="description"
+      content="Pearls — Clean botanical beauty storefront offering lip gloss and lip oils, body mists and fragrances, and skincare essentials."
+    />
+    <meta property="og:title" content="Pearls — Clean Botanical Beauty Storefront" />
+    <meta
+      property="og:description"
+      content="Pearls — Clean botanical beauty storefront offering lip gloss and lip oils, body mists and fragrances, and skincare essentials."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement-bar">
+      Free shipping on all orders $50+ · Use code PEARLS25 for 25% off ritual sets
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <button
+          type="button"
+          class="hamburger-btn"
+          data-hamburger
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="shop.html" class="nav-link">Shop</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="index.html" class="brand-wordmark">PEARLS</a>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            data-search-toggle
+            aria-label="Search products"
+            aria-expanded="false"
+            aria-controls="header-search-bar"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="21" y2="21" />
+            </svg>
+          </button>
+
+          <a href="cart.html" class="cart-link" aria-label="Shopping bag">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M6 7h12l1 13H5L6 7z" />
+              <path d="M9 7a3 3 0 0 1 6 0" />
+            </svg>
+            <span class="cart-label-text">Bag</span>
+            <span class="cart-count" data-cart-count>0</span>
+          </a>
+        </div>
+      </div>
+
+      <div id="header-search-bar" class="header-search-bar" data-search-bar>
+        <div class="container">
+          <form class="header-search-form" data-header-search-form>
+            <label for="header-search-input" class="sr-only">Search Pearls products</label>
+            <input
+              id="header-search-input"
+              type="search"
+              class="header-search-input"
+              data-header-search-input
+              placeholder="Search lip oils, body mists, facial serums..."
+            />
+            <button type="submit" class="btn btn-primary btn-sm">Search</button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav-backdrop" data-mobile-backdrop></div>
+    <aside
+      id="mobile-nav-drawer"
+      class="mobile-nav-drawer"
+      data-mobile-drawer
+      aria-label="Mobile navigation"
+    >
+      <div class="mobile-nav-head">
+        <span class="brand-wordmark">PEARLS</span>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile links">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="shop.html" class="mobile-nav-link">Shop All</a>
+        <a href="about.html" class="mobile-nav-link">About Pearls</a>
+        <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+        <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+        <a href="checkout.html" class="mobile-nav-link">Checkout</a>
+      </nav>
+      <div class="mobile-nav-categories">
+        <span class="mobile-nav-kicker">Collections</span>
+        <a href="shop.html?category=lip-care" class="mobile-cat-link">Lip Gloss &amp; Lip Oils</a>
+        <a href="shop.html?category=body-mists" class="mobile-cat-link">Body Mists &amp; Fragrances</a>
+        <a href="shop.html?category=skincare" class="mobile-cat-link">Skin Care Products</a>
+      </div>
+    </aside>
+
+    <main>
+      <!-- Hero Showcase (Reference Layout) -->
+      <section class="hero-section" aria-label="Featured Pearls Collections">
+        <div class="container hero-slider">
+          <!-- Slide 1: Skincare -->
+          <div class="hero-slide is-active" data-hero-slide>
+            <div class="hero-grid">
+              <div class="hero-copy">
+                <p class="hero-kicker">Essential Items</p>
+                <h1 class="hero-title">Beauty Inspired by Real Life</h1>
+                <p class="hero-subtitle">
+                  Made using clean, botanical ingredients, our lip oils, body mists, and skincare essentials are crafted for luminous everyday rituals.
+                </p>
+                <div class="hero-actions">
+                  <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                  <a href="about.html" class="btn btn-secondary">Our Story</a>
+                </div>
+              </div>
+              <div class="hero-visual">
+                <div class="hero-art-frame">
+                  <svg viewBox="0 0 460 360" width="100%" height="100%" role="img" aria-label="Pearls Perfecting Botanical Facial Oil with sunlit botanical leaf shadows">
+                    <defs>
+                      <linearGradient id="heroBottle" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#ffffff" />
+                        <stop offset="65%" stop-color="#f2f3f0" />
+                        <stop offset="100%" stop-color="#dedfd9" />
+                      </linearGradient>
+                    </defs>
+                    <!-- Soft sunlit leaf shadows -->
+                    <path d="M290,10 C340,40 390,90 440,80 C410,130 350,140 310,100 Z" fill="#4E6E58" opacity="0.88" />
+                    <path d="M350,0 C395,30 430,55 456,42 C445,88 395,95 365,62 Z" fill="#3B5643" opacity="0.85" />
+                    <ellipse cx="235" cy="306" rx="135" ry="18" fill="rgba(20,24,21,0.09)" />
+                    <path d="M120,295 C150,270 190,265 215,292 C185,310 140,308 120,295 Z" fill="rgba(20,24,21,0.05)" />
+                    <!-- Studio Dropper Bottle -->
+                    <rect x="164" y="138" width="132" height="164" rx="22" fill="url(#heroBottle)" stroke="rgba(20,24,21,0.08)" stroke-width="1.4" />
+                    <rect x="176" y="150" width="16" height="140" rx="8" fill="#ffffff" opacity="0.8" />
+                    <rect x="192" y="106" width="76" height="32" rx="6" fill="#ecebe7" stroke="rgba(20,24,21,0.09)" stroke-width="1" />
+                    <path d="M210,106 L210,60 C210,40 250,40 250,60 L250,106 Z" fill="#fafaf8" stroke="rgba(20,24,21,0.1)" stroke-width="1.2" />
+                    <text x="230" y="208" text-anchor="middle" font-size="16" font-weight="700" letter-spacing="3.5" fill="#141815" font-family="serif">PEARLS</text>
+                    <line x1="200" y1="224" x2="260" y2="224" stroke="rgba(20,24,21,0.14)" stroke-width="1" />
+                    <text x="230" y="248" text-anchor="middle" font-size="9" letter-spacing="2" fill="#4E6E58" font-family="sans-serif">PERFECTING</text>
+                    <text x="230" y="263" text-anchor="middle" font-size="9" letter-spacing="2" fill="#5A605C" font-family="sans-serif">FACIAL OIL</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: Lip Gloss & Lip Oils -->
+          <div class="hero-slide" data-hero-slide>
+            <div class="hero-grid">
+              <div class="hero-copy">
+                <p class="hero-kicker">Lip Care Ritual</p>
+                <h1 class="hero-title">Glass-Shine Lip Oils &amp; Peptides</h1>
+                <p class="hero-subtitle">
+                  Nourishing cloudberry and plant squalane formulas that cushion lips in mirror sheen with zero stickiness.
+                </p>
+                <div class="hero-actions">
+                  <a href="shop.html?category=lip-care" class="btn btn-primary">Shop Lip Care</a>
+                  <a href="product-detail.html?id=pearl-dew-lip-oil" class="btn btn-secondary">View Pearl Dew</a>
+                </div>
+              </div>
+              <div class="hero-visual">
+                <div class="hero-art-frame">
+                  <svg viewBox="0 0 460 360" width="100%" height="100%" role="img" aria-label="Pearls Dew Lip Oil bottle and applicator">
+                    <defs>
+                      <linearGradient id="heroLip" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+                        <stop offset="35%" stop-color="#E3B8BA" />
+                        <stop offset="85%" stop-color="#BA8084" />
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="230" cy="306" rx="124" ry="16" fill="rgba(20,24,21,0.09)" />
+                    <rect x="166" y="138" width="76" height="162" rx="18" fill="url(#heroLip)" stroke="rgba(20,24,21,0.1)" stroke-width="1.4" />
+                    <rect x="176" y="148" width="12" height="142" rx="6" fill="#ffffff" opacity="0.5" />
+                    <rect x="174" y="64" width="60" height="74" rx="8" fill="#f7f6f3" stroke="rgba(20,24,21,0.12)" stroke-width="1.2" />
+                    <text x="204" y="216" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="3" fill="#141815" font-family="serif">PEARLS</text>
+                    <text x="204" y="234" text-anchor="middle" font-size="8" letter-spacing="1.6" fill="#2A2F2C" font-family="sans-serif">LIP OIL</text>
+                    <!-- Wand -->
+                    <rect x="278" y="72" width="18" height="58" rx="6" fill="#f7f6f3" stroke="rgba(20,24,21,0.12)" stroke-width="1.2" />
+                    <rect x="284" y="130" width="6" height="130" fill="#d5d2cb" />
+                    <path d="M277,260 C277,254 297,254 297,260 L294,292 C293,300 281,300 280,292 Z" fill="#BA8084" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: Body Mists & Fragrances -->
+          <div class="hero-slide" data-hero-slide>
+            <div class="hero-grid">
+              <div class="hero-copy">
+                <p class="hero-kicker">Botanical Scents</p>
+                <h1 class="hero-title">Airy Body Mists &amp; Skin Perfumes</h1>
+                <p class="hero-subtitle">
+                  Soft white tea, crushed sage, and sun-warmed neroli distilled into fine skin-friendly mists for effortless layering.
+                </p>
+                <div class="hero-actions">
+                  <a href="shop.html?category=body-mists" class="btn btn-primary">Shop Fragrances</a>
+                  <a href="product-detail.html?id=white-tea-sage-body-mist" class="btn btn-secondary">Explore White Tea</a>
+                </div>
+              </div>
+              <div class="hero-visual">
+                <div class="hero-art-frame">
+                  <svg viewBox="0 0 460 360" width="100%" height="100%" role="img" aria-label="Pearls White Tea and Sage Body Mist">
+                    <defs>
+                      <linearGradient id="heroMist" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+                        <stop offset="40%" stop-color="#9AB4A2" />
+                        <stop offset="90%" stop-color="#4E6E58" />
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="230" cy="308" rx="126" ry="16" fill="rgba(20,24,21,0.1)" />
+                    <rect x="160" y="120" width="140" height="182" rx="18" fill="url(#heroMist)" stroke="rgba(20,24,21,0.12)" stroke-width="1.4" />
+                    <rect x="172" y="132" width="16" height="158" rx="8" fill="#ffffff" opacity="0.45" />
+                    <rect x="206" y="84" width="48" height="36" rx="4" fill="#232825" />
+                    <rect x="212" y="54" width="36" height="32" rx="5" fill="#141815" />
+                    <rect x="180" y="160" width="100" height="106" rx="3" fill="#fcfcfa" />
+                    <text x="230" y="198" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="3" fill="#141815" font-family="serif">PEARLS</text>
+                    <line x1="202" y1="212" x2="258" y2="212" stroke="#d5d8d5" stroke-width="1" />
+                    <text x="230" y="232" text-anchor="middle" font-size="8.5" letter-spacing="1.6" fill="#4E6E58" font-family="sans-serif">WHITE TEA &amp; SAGE</text>
+                    <text x="230" y="246" text-anchor="middle" font-size="8" letter-spacing="1.4" fill="#626864" font-family="sans-serif">BODY MIST</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-controls" aria-label="Hero slide pagination">
+            <button type="button" class="hero-dot is-active" data-hero-dot aria-label="Slide 1: Skincare" aria-pressed="true"></button>
+            <button type="button" class="hero-dot" data-hero-dot aria-label="Slide 2: Lip Care" aria-pressed="false"></button>
+            <button type="button" class="hero-dot" data-hero-dot aria-label="Slide 3: Fragrances" aria-pressed="false"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Products Section -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Our Featured Products</h2>
+            <p class="section-subtitle">Get the skin, lips, and scent ritual you want to feel every day.</p>
+          </div>
+          <div id="featured-products-grid" class="product-grid-4"></div>
+        </div>
+      </section>
+
+      <!-- Dual Editorial Collection Banners (Matching Reference Image) -->
+      <section class="section-tight" aria-label="Featured collections">
+        <div class="container">
+          <div class="promo-split">
+            <article class="promo-card promo-card--stone">
+              <div class="promo-content">
+                <p class="promo-kicker">New Collection</p>
+                <h2 class="promo-title">Intensive Glow C+ Serum</h2>
+                <p class="promo-text">
+                  Stabilized botanical vitamin C and hyaluronic essence for luminous, balanced skin.
+                </p>
+                <a href="shop.html?category=skincare" class="btn btn-secondary btn-sm">Explore Skincare</a>
+              </div>
+              <div class="promo-visual" aria-hidden="true">
+                <svg viewBox="0 0 180 200" width="160" height="180">
+                  <ellipse cx="92" cy="182" rx="44" ry="8" fill="rgba(20,24,21,0.08)" />
+                  <rect x="64" y="68" width="56" height="110" rx="10" fill="#ffffff" stroke="rgba(20,24,21,0.12)" />
+                  <rect x="74" y="28" width="36" height="40" rx="4" fill="#d5bc96" />
+                  <text x="92" y="122" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="1.6" fill="#141815" font-family="serif">PEARLS</text>
+                  <path d="M12,175 C28,150 48,145 58,170 C40,182 22,182 12,175 Z" fill="#4E6E58" opacity="0.85" />
+                  <path d="M134,172 C146,148 164,145 174,168 C156,180 144,180 134,172 Z" fill="#6F937B" opacity="0.82" />
+                </svg>
+              </div>
+            </article>
+
+            <article class="promo-card promo-card--sage">
+              <div class="promo-content">
+                <p class="promo-kicker">Seasonal Rituals</p>
+                <h2 class="promo-title">25% off Everything</h2>
+                <p class="promo-text">
+                  Layer lip oils, fine body mists, and clean facial oils. Apply code PEARLS25 in your bag.
+                </p>
+                <a href="shop.html" class="btn btn-secondary btn-sm">Shop Collection</a>
+              </div>
+              <div class="promo-visual" aria-hidden="true">
+                <svg viewBox="0 0 180 200" width="160" height="180">
+                  <rect x="44" y="68" width="44" height="92" rx="8" transform="rotate(-14 66 114)" fill="#2F4E73" />
+                  <rect x="54" y="42" width="24" height="28" rx="3" transform="rotate(-14 66 56)" fill="#d6b48c" />
+                  <rect x="96" y="78" width="44" height="92" rx="8" transform="rotate(8 118 124)" fill="#3B5643" />
+                  <rect x="106" y="52" width="24" height="28" rx="3" transform="rotate(8 118 66)" fill="#e3c8a4" />
+                  <circle cx="138" cy="48" r="24" fill="#F2E2A8" opacity="0.85" />
+                </svg>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Product Promotion Section -->
+      <section class="section" aria-label="Best product promotion">
+        <div class="container">
+          <div class="best-promo-grid">
+            <div class="best-promo-visual">
+              <span class="best-promo-tag">Best Seller</span>
+              <svg viewBox="0 0 340 280" width="100%" height="100%" role="img" aria-label="Pearl Dew Lip Oil best selling studio edition">
+                <defs>
+                  <linearGradient id="bestLipGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82" />
+                    <stop offset="32%" stop-color="#E3B8BA" />
+                    <stop offset="82%" stop-color="#BA8084" />
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.55" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="170" cy="244" rx="102" ry="14" fill="rgba(20,24,21,0.11)" />
+                <rect x="108" y="96" width="76" height="142" rx="16" fill="url(#bestLipGlass)" stroke="rgba(20,24,21,0.12)" stroke-width="1.4" />
+                <rect x="118" y="106" width="12" height="122" rx="6" fill="#ffffff" opacity="0.52" />
+                <rect x="114" y="34" width="64" height="62" rx="7" fill="#f7f6f3" stroke="rgba(20,24,21,0.12)" stroke-width="1.2" />
+                <text x="146" y="164" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2.6" fill="#141815" font-family="serif">PEARLS</text>
+                <text x="146" y="182" text-anchor="middle" font-size="7.5" letter-spacing="1.4" fill="#2A2F2C" font-family="sans-serif">PEARL DEW</text>
+                <!-- Plush Wand -->
+                <rect x="216" y="42" width="18" height="54" rx="5" fill="#f7f6f3" stroke="rgba(20,24,21,0.12)" stroke-width="1.2" />
+                <rect x="222" y="96" width="6" height="114" fill="#d5d2cb" />
+                <path d="M215,210 C215,204 235,204 235,210 L232,236 C231,243 219,243 218,236 Z" fill="#BA8084" />
+              </svg>
+            </div>
+
+            <div class="best-promo-content">
+              <p class="hero-kicker">Most-Loved Formula</p>
+              <h2 class="best-promo-title">Pearl Dew Lip Oil</h2>
+              <div class="best-promo-price">
+                <span class="tabular-nums">$22.00</span>
+                <span class="product-compare-price tabular-nums">$26.00</span>
+                <span class="product-meta-line" style="text-transform:none; letter-spacing:0;">· 4.9 ★ (142 reviews)</span>
+              </div>
+              <p class="best-promo-desc">
+                Our signature cushion lip treatment combines cold-pressed cloudberry seed, jojoba esters, and plant squalane for luminous glass shine with zero stickiness.
+              </p>
+              <ul class="best-promo-highlights">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4E6E58" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span>12-hour moisture barrier lock without heavy tackiness</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4E6E58" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span>Available in Clear Quartz, Rosewood Sheen, and Honey Nectar</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4E6E58" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span>Save 25% on ritual bundles with code PEARLS25</span>
+                </li>
+              </ul>
+              <div class="best-promo-actions">
+                <button type="button" class="btn btn-primary" data-quick-add="pearl-dew-lip-oil">
+                  Add to Bag — $22.00
+                </button>
+                <a href="product-detail.html?id=pearl-dew-lip-oil" class="btn btn-secondary">
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-Column Value Strip -->
+      <section class="section" aria-label="Pearls service guarantees">
+        <div class="container">
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 8l-9-5-9 5v8l9 5 9-5V8z" />
+                  <path d="M3.3 7l8.7 5 8.7-5" />
+                  <path d="M12 22V12" />
+                </svg>
+              </div>
+              <h3 class="value-title">Free Shipping</h3>
+              <p class="value-desc">Complimentary delivery on all orders over $50.</p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 22c5.5-2.5 8-7.5 8-12 0-4.4-3.6-8-8-8S4 5.6 4 10c0 4.5 2.5 9.5 8 12z" />
+                  <path d="M12 6v12" />
+                </svg>
+              </div>
+              <h3 class="value-title">30-Day Returns</h3>
+              <p class="value-desc">Hassle-free returns and exchanges within 30 days.</p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </div>
+              <h3 class="value-title">Personal Concierge</h3>
+              <p class="value-desc">Dedicated beauty guidance Monday through Saturday.</p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="5" width="20" height="14" rx="2" />
+                  <line x1="2" y1="10" x2="22" y2="10" />
+                </svg>
+              </div>
+              <h3 class="value-title">Flexible Payment</h3>
+              <p class="value-desc">Pay seamlessly by major cards or cash on delivery.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- As Seen In Press & Reviews Band -->
+      <section class="press-band" aria-label="Press and customer praise">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">As seen in</h2>
+          </div>
+          <div class="press-grid">
+            <article class="press-card">
+              <div class="press-publication">Parker &amp; Co.</div>
+              <p class="press-quote">
+                &ldquo;The Pearl Dew Lip Oil gives glass-like shine without a trace of stickiness, and the concierge support is thoughtful.&rdquo;
+              </p>
+              <span class="press-author">Maya Lin · Beauty Editor</span>
+            </article>
+
+            <article class="press-card">
+              <div class="press-publication">The Hayden</div>
+              <p class="press-quote">
+                &ldquo;White Tea &amp; Sage Body Mist layers effortlessly with skincare—clean, tranquil, and genuinely long-wearing.&rdquo;
+              </p>
+              <span class="press-author">Elena Vance · Fragrance Columnist</span>
+            </article>
+
+            <article class="press-card">
+              <div class="press-publication">Good Mood</div>
+              <p class="press-quote">
+                &ldquo;Finally a three-step botanical routine that feels calm on sensitive skin while delivering visible daily glow.&rdquo;
+              </p>
+              <span class="press-author">Nadia Brooks · Verified Customer</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Testimonials Section -->
+      <section class="section" aria-label="Customer testimonials">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Loved by Our Community</h2>
+            <p class="section-subtitle">Real results from customers using Pearls lip care, body mists, and skincare daily.</p>
+          </div>
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="testimonial-quote" style="margin-top:12px;">
+                  &ldquo;My lips used to peel every winter, and within one week of switching to Pearl Dew Lip Oil they stayed cushioned all day without reapplying every hour.&rdquo;
+                </p>
+              </div>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">Clara Morales · Art Director</div>
+                <div class="testimonial-product">Verified Buyer · Pearl Dew Lip Oil</div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="testimonial-quote" style="margin-top:12px;">
+                  &ldquo;White Tea &amp; Sage Body Mist has replaced my heavy perfumes. It smells crisp and botanical right out of the shower and never irritates my neck.&rdquo;
+                </p>
+              </div>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">Hannah Okafor · Architect</div>
+                <div class="testimonial-product">Verified Buyer · White Tea &amp; Sage Body Mist</div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="testimonial-quote" style="margin-top:12px;">
+                  &ldquo;I pair the Glow C+ Serum every morning with Perfecting Botanical Facial Oil at night—my redness calmed noticeably within two weeks.&rdquo;
+                </p>
+              </div>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">Sophie Sato · Dermatological Esthetician</div>
+                <div class="testimonial-product">Verified Buyer · Intensive Glow C+ Serum</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Home FAQ Section -->
+      <section class="home-faq-band" aria-label="Frequently asked questions">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Answers about ingredients, scent layering, shipping, and returns.</p>
+          </div>
+          <div class="home-faq-wrap">
+            <div class="faq-list">
+              <div class="faq-item is-open">
+                <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="true">
+                  <span>What makes Pearls Lip Gloss &amp; Lip Oils non-sticky?</span>
+                  <span data-faq-symbol aria-hidden="true">−</span>
+                </button>
+                <div class="faq-answer">
+                  We replace heavy synthetic polybutene with cold-pressed cloudberry seed oil, jojoba esters, and olive-derived squalane so your lips get reflective glass shine with a lightweight balm feel.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false">
+                  <span>Are Pearls Body Mists safe for sensitive skin and hair?</span>
+                  <span data-faq-symbol aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  Yes. Our Body Mists are crafted on soothing white tea and aloe hydrosol bases without drying alcohols, making them gentle enough to mist directly onto skin, neck, and hair.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false">
+                  <span>How do I layer the Vitamin C Serum and Botanical Facial Oil?</span>
+                  <span data-faq-symbol aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  Apply two pumps of Intensive Glow C+ Serum onto clean, slightly damp skin first to brighten and hydrate, then press 3 drops of Perfecting Botanical Facial Oil over top to seal in moisture.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false">
+                  <span>Do you offer free shipping and shade exchanges?</span>
+                  <span data-faq-symbol aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  Standard shipping is complimentary on all orders over $50, and every purchase includes our 30-day return or shade exchange guarantee.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">PEARLS</div>
+            <p class="footer-about">
+              Clean botanical beauty formulated for luminous skin, cushioned lips, and tranquil everyday fragrance rituals.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Shop</h3>
+            <ul class="footer-links">
+              <li><a href="shop.html">All Products</a></li>
+              <li><a href="shop.html?category=lip-care">Lip Gloss &amp; Lip Oils</a></li>
+              <li><a href="shop.html?category=body-mists">Body Mists &amp; Fragrances</a></li>
+              <li><a href="shop.html?category=skincare">Skin Care Products</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Company</h3>
+            <ul class="footer-links">
+              <li><a href="about.html">About Pearls</a></li>
+              <li><a href="contact.html">Contact &amp; FAQ</a></li>
+              <li><a href="cart.html">Shopping Bag</a></li>
+              <li><a href="checkout.html">Checkout</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Newsletter</h3>
+            <p class="footer-about">Receive 10% off your first ritual and seasonal batch notes.</p>
+            <form class="newsletter-form" data-newsletter-form novalidate>
+              <label for="footer-email" class="sr-only">Email address</label>
+              <input
+                id="footer-email"
+                type="email"
+                class="field-input"
+                placeholder="you@example.com"
+                required
+              />
+              <button type="submit" class="btn btn-primary btn-sm">Join</button>
+            </form>
+            <p class="newsletter-msg" data-newsletter-msg aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Pearls Botanical Beauty. All rights reserved.</span>
+          <span>Cruelty-Free · Dermatologist Tested · Recyclable Glass</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
